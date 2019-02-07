@@ -14,3 +14,6 @@ When comparing two float values that are supposed to equal, the comparison might
 
 **What is the difference between parameter and argument?**
 * A parameter is the variable that is passed to the function, whereas arguments are the actual values
+
+Pointers
+The argument for using pointers is that when passing something by value to a function, you are creating a copy in the function and not really affecting the original memory in stack. Further, C++ is unable to return more than one value. So, it is always good practice to send pass using pointers (sending in addresses pointing to the value) so that you can update the original variables in stack in any function. 
