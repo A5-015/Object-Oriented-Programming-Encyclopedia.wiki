@@ -11,3 +11,6 @@ When comparing two float values that are supposed to equal, the comparison might
 * Logical shifts can be useful as efficient ways to perform multiplication or division of unsigned integers by powers of two. Shifting left by n bits on a signed or unsigned binary number has the effect of multiplying it by 2n. Shifting right by n bits on an unsigned binary number has the effect of dividing it by 2n (rounding towards 0).
 * When comparing branch or logical operations, the latter is much faster
 * Cerr does not store the output message into a buffer, whereas cout and clog do 
+
+**What is the difference between parameter and argument?**
+* A parameter is the variable that is passed to the function, whereas arguments are the actual values
