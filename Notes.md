@@ -7,7 +7,7 @@ When comparing two float values that are supposed to equal, the comparison might
 
 
 
-**Speed**<br>
+**Speed**
 * Logical shifts can be useful as efficient ways to perform multiplication or division of unsigned integers by powers of two. Shifting left by n bits on a signed or unsigned binary number has the effect of multiplying it by 2n. Shifting right by n bits on an unsigned binary number has the effect of dividing it by 2n (rounding towards 0).
 * When comparing branch or logical operations, the latter is much faster
 * Cerr does not store the output message into a buffer, whereas cout and clog do 
@@ -15,5 +15,5 @@ When comparing two float values that are supposed to equal, the comparison might
 **What is the difference between parameter and argument?**
 * A parameter is the variable that is passed to the function, whereas arguments are the actual values
 
-**Pointers**
+**Pointers**<br>
 The argument for using pointers is that when passing something by value to a function, you are creating a copy in the function and not really affecting the original memory in stack. Further, C++ is unable to return more than one value. So, it is always good practice to send pass using pointers (sending in addresses pointing to the value) so that you can update the original variables in stack in any function. 
