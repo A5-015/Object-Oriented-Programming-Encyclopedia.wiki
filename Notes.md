@@ -21,12 +21,13 @@ The argument for using pointers is that when passing something by value to a fun
 "&" reference --> address <br>
 "*" deference --> get whatever the address contains <br>
 
-
+How pointer increments work?
 `char *p;`<br>
 `char a;`<br>
 `p = &a;` <br>
 `p += 1;`<br>
 
+When the pointer above is incremented, the pointer now points to the next chunk of memory. Characters only occupy 8 bits of memory, thus incrementing the pointer changes the address to the next subcell (byte).
 
 
 **Hardware Talk**<br>
