@@ -31,7 +31,7 @@ When the pointer above is incremented, the pointer now points to the next chunk 
 
 In C++ `sizeof(int)` gives you the bytes a given variable stores. This also tells you how your pointer is incremented for a given variable type.
 
-The `NULL` pointer is useful in data structures such as trees or linked lists, where the last member in the structure must point to something. To avoid any random pointing or errors, the last members point to NULL, which is a pointer to no data.
+The `nullptr` pointer is useful in data structures such as trees or linked lists, where the last member in the structure must point to something. To avoid any random pointing or errors, the last members point to nullptr, which is a pointer to no data.
 
 Addresses on a given machine are all the same size, so pointers are all the same size, no matter what they point to.
 
