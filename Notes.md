@@ -22,11 +22,10 @@ The argument for using pointers is that when passing something by value to a fun
 "*" deference --> get whatever the address contains <br>
 
 
-`char *p;`
-`char a;`
-
-`p = &a;`
-`p += 1;`
+`char *p;`<br>
+`char a;`<br>
+`p = &a;` <br>
+`p += 1;`<br>
 
 
 
