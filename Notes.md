@@ -33,6 +33,8 @@ In C++ `sizeof(int)` gives you the bytes a given variable stores. This also tell
 
 The `NULL` pointer is useful in data structures such as trees or linked lists, where the last member in the structure must point to something. To avoid any random pointing or errors, the last members point to NULL, which is a pointer to no data.
 
+Addresses on a given machine are all the same size, so pointers are all the same size, no matter what they point to.
+
 
 **Hardware Talk**<br>
 CPU contains functional units. They don't contain any complicated functions; such functions are emulated using lower operations. It is too costly use hardware to carry out complex operations.
