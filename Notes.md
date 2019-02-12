@@ -16,4 +16,16 @@ When comparing two float values that are supposed to equal, the comparison might
 * A parameter is the variable that is passed to the function, whereas arguments are the actual values
 
 **Pointers**<br>
-The argument for using pointers is that when passing something by value to a function, you are creating a copy in the function and not really affecting the original memory in stack. Further, C++ is unable to return more than one value. So, it is always good practice to send pass using pointers (sending in addresses pointing to the value) so that you can update the original variables in stack in any function. 
+The argument for using pointers is that when passing something by value to a function, you are creating a copy in the function and not really affecting the original memory in stack. Further, C++ is unable to return more than one value. So, it is always good practice to send pass using pointers (sending in addresses pointing to the value) so that you can update the original variables in stack in any function.
+
+& reference --> address
+* deference --> get whatever the address contains
+
+**Hardware Talk**<br>
+CPU contains functional units. They don't contain any complicated functions; such functions are emulated using lower operations. It is too costly use hardware to carry out complex operations.
+
+Everything is loaded from the Random Access Memory (RAM) to the register in the CPU/GPU. The GPU is a more specialized CPU, optimized to carry out specific functions. We can write/read into the RAM and load from the RAM into the the CPU/GPU. Several variables can also be packed into one memory block in the RAM, which means that there would have to be some reference address for the subcells in a memory block. This can be done by assigning an address to each subcell.
+
+
+
+ 
