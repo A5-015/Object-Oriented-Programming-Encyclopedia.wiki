@@ -33,7 +33,9 @@ In C++ <br>
 
 `sizeof(int)` <br>
 
-gives you the bytes a given variable stores. This also tells you how your pointer is incremented for a given variable type
+gives you the bytes a given variable stores. This also tells you how your pointer is incremented for a given variable type.
+
+The NULL pointer is useful in data structures such as trees or linked lists, where the last member in the structure must point to something. To avoid any random pointing or errors, the last members point to NULL, which is a pointer to no data.
 
 
 **Hardware Talk**<br>
