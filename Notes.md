@@ -37,6 +37,11 @@ Addresses on a given machine are all the same size, so pointers are all the same
 
 When talking about pointers and arrays, it is best to use auxiliary pointers to refer to different pieces of data in an array. While the name of an array results in the address of the first data point in an array, this cannot be "incremented" like pointers can be. Thus, it would be best to store the address of the first data point in a new pointer and then increment the pointer. 
 
+A program counter is a register in a computer processor that contains the address (location) of the instruction being executed at the current time. As each instruction gets fetched, the program counter increases its stored value by 1.
+
+Calling a function looks like this:<br>
+![](https://i.imgur.com/PUk7SHS.png)
+
 
 **Hardware Talk**<br>
 CPU contains functional units. They don't contain any complicated functions; such functions are emulated using lower operations. It is too costly use hardware to carry out complex operations.
