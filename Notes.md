@@ -39,7 +39,7 @@ When talking about pointers and arrays, it is best to use auxiliary pointers to 
 
 A program counter is a register in a computer processor that contains the address (location) of the instruction being executed at the current time. As each instruction gets fetched, the program counter increases its stored value by 1.
 
-Calling a function looks like this:<br>
+**Calling a function looks like this:<br>**
 ![](https://i.imgur.com/PUk7SHS.png)
 
 
