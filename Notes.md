@@ -50,7 +50,7 @@ Everything is loaded from the Random Access Memory (RAM) to the register in the 
 
 **Other** <br>
 
-Namespace is just the declaration of scope, it is a keyword. So namespace std calls "std" which is a namespace. We can define our own name  spaces like this:
+Namespace is just the declaration of scope, it is a keyword. So namespace std calls "std" which is a namespace. We can define our own name  spaces like this:<br>
 `namespace space_A{`<br>
     `void foo(){`<br>
         `cout << "test" << endl;`<br>
