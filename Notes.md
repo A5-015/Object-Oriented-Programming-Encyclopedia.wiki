@@ -48,6 +48,13 @@ CPU contains functional units. They don't contain any complicated functions; suc
 
 Everything is loaded from the Random Access Memory (RAM) to the register in the CPU/GPU. The GPU is a more specialized CPU, optimized to carry out specific functions. We can write/read into the RAM and load from the RAM into the the CPU/GPU. Several variables can also be packed into one memory block in the RAM, which means that there would have to be some reference address for the subcells in a memory block. This can be done by assigning an address to each subcell.
 
+**Other** <br>
+Namespace is just the declaration of scope, it is a keyword. So namespace std calls "std" which is a namespace. We can define our own name  spaces like this:
+`namespace space_A{`
+    `void foo(){`
+        `cout << "test" << endl;`
+    `}`
+`}`
 
 
  
