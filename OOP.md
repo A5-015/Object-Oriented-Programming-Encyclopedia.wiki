@@ -33,3 +33,7 @@ virtual void foo {return x;}<br>
 void bar {return y;}<br>
 }`
 
+`Derived derived;`
+`Base *bptr = &derived`
+
+
