@@ -67,4 +67,13 @@ You can do a template class by doing `template <class T>`
 
 You can use a vector the array style with a for loop and an index
 
-or you can use it the STL way, which is to: `svec.push_back(word)`
+or you can use it the STL way, which is to: `svec.push_back(word)`. Essentially, this pushes the element to the back of the vector. 
+
+Its also possible to get the size using `svec.size()`
+
+To get output: You can write it the easy array way 
+
+`for (int i = 0; i < ivec.size(); i++{' <br>
+`        cout << ivec[i] << endl;` <br>
+
+
