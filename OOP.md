@@ -41,7 +41,7 @@ void bar {return y;}<br>
 
 Because pointers of class Base can only access members of Base class, this is all allowed. However, because foo is a `virtual` function, it would actually look towards the Derived class definition of foo and execute the code there. `virtual` sort of makes the function smart enough to look at the derived class.
 
-_maybe the slides help: _"what the virtual keyword does is to allow a 
+_maybe the slides help_: "what the virtual keyword does is to allow a 
 member of a derived class with the same name as one in the base class 
 to be appropriately called from a pointer, and more precisely when the 
 type of the pointer is a pointer to the base class that is pointing to an 
