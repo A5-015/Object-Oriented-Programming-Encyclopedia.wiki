@@ -11,4 +11,6 @@ If const keyword gets placed right before {}, then it is a const member function
 Both can be used.
 
 const objects are limited to access only member functions marked
-as const
+as const.
+
+You can also declare a class as normal, but pass it in as const.
