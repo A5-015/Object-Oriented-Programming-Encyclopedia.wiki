@@ -9,3 +9,6 @@ If const keyword gets placed in the very beginning, then it is a function return
 If const keyword gets placed right before {}, then it is a const member function.
 
 Both can be used.
+
+const objects are limited to access only member functions marked
+as const
