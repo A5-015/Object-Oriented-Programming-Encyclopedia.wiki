@@ -60,4 +60,11 @@ Namespace is just the declaration of scope, it is a keyword. So namespace std ca
 
 "std" is a class, calling `using namespace std` instantiates a std object which is used throughout the duration of the program.
 
+
+**STL** <br>
  
+You can do a template class by doing `template <class T>`
+
+You can use a vector the array style with a for loop and an index
+
+or you can use it the STL way, which is to: `svec.push_back(word)`
