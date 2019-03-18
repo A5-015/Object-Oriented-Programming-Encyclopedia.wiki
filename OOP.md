@@ -36,4 +36,9 @@ void bar {return y;}<br>
 `Derived derived;`<br>
 `Base *bptr = &derived`
 
+`bptr->foo;`<br>
+`bptr->bar;`<br>
+
+Because pointers of class Base can only access members of Base class, this is all allowed. However, because foo is a `virtual` function, it would actually look towards the Derived class definition of foo and execute the code there. `virtual` sort of makes the function smart enough to look at the derived class.
+
 
