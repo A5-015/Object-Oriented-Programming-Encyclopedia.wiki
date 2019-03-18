@@ -28,4 +28,8 @@ friends only work one-way; if declared, otherwise cannot be implied
 If pointer is of type base class and is assigned address of derived, it will only be able to access things from base class, unless its defined again in derived class and the base class function is virtual
 
 say that foo is declared like this in Base: 
-`virtual void foo {return x;}`
+`Class Base {
+virtual void foo {return x;};
+void bar {return y;}
+}`
+
