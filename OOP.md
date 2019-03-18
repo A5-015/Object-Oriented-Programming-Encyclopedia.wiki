@@ -14,3 +14,18 @@ const objects are limited to access only member functions marked
 as const.
 
 You can also declare a class as normal, but pass it in as const.
+
+
+**Friend** <br>
+
+a non member function can access the private and protected members of a class if it is declared as a friend of that class; NOT a member of the class it is friends with 
+
+side note: sometimes, when working with friend classes, you may need to have an empty declaration of a class so that there is no run-time error 
+
+friends only work one-way; if declared, otherwise cannot be implied
+
+**Polymorphism** <br>
+If pointer is of type base class and is assigned address of derived, it will only be able to access things from base class, unless its defined again in derived class and the base class function is virtual
+
+say that foo is declared like this in Base: 
+`virtual void foo {return x;}`
