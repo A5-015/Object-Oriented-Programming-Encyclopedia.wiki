@@ -47,4 +47,28 @@ to be appropriately called from a pointer, and more precisely when the
 type of the pointer is a pointer to the base class that is pointing to an 
 object of the derived class"
 
+**Operator Overloading** <br>
+
+This is how to overload an operator inside a class:
+
+`Circle operator+(const Circle& C){`<br>
+`Circle C1;`<br>
+`C1.x = this->x + C.x;`<br>
+`C1.y = this->y + C.y;`<br>
+`return C1;}`<br>
+
+When you want to call it in main, there's two ways to do it:
+`int main() {`<br>
+`Circle C3; `<br>
+`C3 = C1 + C2`<br>
+
+OR
+
+`C3 = C1.operator+(C2)`<br>
+
+
+
+
+
+
 
