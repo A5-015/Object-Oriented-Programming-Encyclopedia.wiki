@@ -77,3 +77,12 @@ To get output: You can write it the easy array way
 `        cout << ivec[i] << endl;` <br>
 
 
+**References and Pointers** <br>
+
+References and pointers behave in a similar way; references are less powerful but sometimes more suitable.
+
+References cannot be reseated; it cannot be made null; it must be initialized when declared
+
+but because they must always reference something, its safer; they're easier to access (no need to use * or anything). Also if reference to object is made, it can just be used with a '.' rather than an arrow '->'.
+
+
