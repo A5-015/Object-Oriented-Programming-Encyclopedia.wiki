@@ -27,7 +27,7 @@ friends only work one-way; if declared, otherwise cannot be implied
 **Polymorphism** <br>
 If pointer is of type base class and is assigned address of derived, it will only be able to access things from base class, unless its defined again in derived class and the base class function is virtual
 
-say that foo is declared like this in Base: 
+say that foo is declared like this in Base: <br>
 `Class Base {` <br>
 `virtual void foo {return x;}` <br>
 `void bar {return y;}` <br>
