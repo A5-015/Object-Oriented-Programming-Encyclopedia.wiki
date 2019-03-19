@@ -73,7 +73,7 @@ Its also possible to get the size using `svec.size()`
 
 To get output: You can write it the easy array way 
 
-`for (int i = 0; i < ivec.size(); i++{' <br>
+`for (int i = 0; i < ivec.size(); i++{` <br>
 `        cout << ivec[i] << endl;` <br>
 
 
